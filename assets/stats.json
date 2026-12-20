@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "username": "Herd1s",
-  "updated_on": "2026-12-19",
+  "updated_on": "2026-12-20",
   "public_repositories": 12,
   "stars": 6,
   "repository_scope": "Owned public repositories, excluding forks; archived repositories included.",
@@ -17,11 +17,11 @@
       "repositories": 1
     },
     {
-      "language": "C#",
+      "language": "C++",
       "repositories": 1
     },
     {
-      "language": "C++",
+      "language": "JavaScript",
       "repositories": 1
     },
     {
@@ -36,46 +36,11 @@
   "contribution_scope": "Anonymously visible GitHub profile activity, possibly including private contribution counts enabled by the owner; no private details accessed.",
   "contributions": {
     "status": "current",
-    "retrieved_on": "2026-12-19",
-    "total": 119,
+    "retrieved_on": "2026-12-20",
+    "total": 122,
     "period": "last year, as displayed by GitHub",
     "source": "https://github.com/users/Herd1s/contributions",
     "days": [
-      {
-        "date": "2025-12-14",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-15",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-16",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-17",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-18",
-        "level": 1,
-        "count": 1
-      },
-      {
-        "date": "2025-12-19",
-        "level": 0,
-        "count": 0
-      },
-      {
-        "date": "2025-12-20",
-        "level": 0,
-        "count": 0
-      },
       {
         "date": "2025-12-21",
         "level": 0,
@@ -1893,6 +1858,11 @@
       },
       {
         "date": "2026-12-19",
+        "level": 2,
+        "count": 3
+      },
+      {
+        "date": "2026-12-20",
         "level": 0,
         "count": 0
       }
@@ -1911,7 +1881,7 @@
     },
     {
       "name": "Control_study",
-      "language": "C#",
+      "language": "JavaScript",
       "stars": 0
     },
     {
